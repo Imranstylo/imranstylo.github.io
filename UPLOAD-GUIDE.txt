@@ -1,0 +1,18 @@
+IMRAN DIGITAL STUDIO — WEBSITE UPDATE
+
+1. Extract this ZIP on your phone or computer.
+2. Open the extracted folder. It contains index.html, topic folders, assets and your existing image assets.
+3. Upload the CONTENTS of the extracted website folder to your existing GitHub repository:
+   https://github.com/imranstylo/imranstylo.github.io
+4. Keep the folder names and file paths exactly the same.
+5. If GitHub asks whether to replace existing files, review the list and replace the website files with this updated version.
+6. Open https://imranstylo.github.io/ after GitHub Pages finishes publishing.
+
+IMPORTANT:
+- Do not delete the Google verification files.
+- The site is static HTML/CSS and is designed for GitHub Pages.
+- Some software has paid plans. Check official pricing before paying.
+- Tool links and app availability can change.
+- Earnings are not guaranteed.
+- Android app development and advanced website coding are much easier with a computer.
+- This ZIP includes your original banners, logo and existing project assets where present.
