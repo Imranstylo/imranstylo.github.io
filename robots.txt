@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://imranstylo.github.io/sitemap.xml
